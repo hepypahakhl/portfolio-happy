@@ -3,65 +3,80 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Happypah Portfolio </title>
- <link rel="apple-touch-icon" sizes="180x180" href="assets/image/apple-touch-icon.png">
- <link rel="icon" type="image/png" sizes="32x32" href="assets/image/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="assets/image/favicon-16x16.png">
+  <meta name="description" content="Portfolio of Happypah Akhila Aziz: Information Systems student, web developer, UI/UX designer, graphic designer and data analyst.">
+  <meta name="theme-color" content="#e8f0fe">
+  <title>Happypah Portfolio</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/image/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/image/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/image/favicon-16x16.png">
   <link rel="manifest" href="assets/image/favicon/site.webmanifest">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <header>
-    <div class="logo">✨ Portfolio 2026</div>
-    <nav>
+    <a href="#home" class="logo">✨ Portfolio 2026</a>
+    <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#cv">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
       <a href="#training">Certifications</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
+    <div class="scroll-progress" aria-hidden="true"></div>
   </header>
 
-  <!-- HERO SECTION -->
-  <section class="hero">
+  <main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
     <div class="hero-left">
       <span class="small-title"><i class="fas fa-code"></i> Information Systems Student</span>
       <h1>Happy's <br>Portfolio</h1>
-      <p>Web Developer | UI/UX Designer | Graphic Designer</p>
+      <p>Web Developer | UI/UX Designer | Graphic Designer | Data Analyst</p>
       <div class="hero-buttons">
         <a href="#projects" class="primary-btn">View Projects</a>
         <a href="#contact" class="secondary-btn">Contact Me</a>
       </div>
+      <div class="hero-stats">
+        <div class="stat"><strong class="stat-num" data-source="#projects .project-card" data-count="18">18</strong><span>Projects</span></div>
+        <div class="stat"><strong class="stat-num" data-source="#training .training-card" data-count="6">6</strong><span>Certifications</span></div>
+        <div class="stat"><strong class="stat-num" data-count="3.71" data-decimals="2">3.71</strong><span>GPA</span></div>
+      </div>
     </div>
     <div class="hero-right">
       <div class="hero-image">
-        <img src="assets/image/me.png" alt="Happypah Portfolio">
+        <img src="assets/image/me.png" alt="Happypah Akhila Aziz">
       </div>
     </div>
   </section>
 
-  <!-- ABOUT SECTION -->
+  <!-- ABOUT -->
   <section id="about" class="about-section">
-    <div class="section-header"><h2> Hi! It's Happy</h2></div>
+    <div class="section-header"><h2>Hi! It's Happy</h2></div>
     <div class="about-content">
-       <p>I'm Happy! Happypah Akhila Aziz an Information Systems student at Universitas Pamulang who loves turning ideas into real digital products. I'm passionate about web development, from frontend design to backend logic and database systems. For me, coding is a way to solve problems and create meaningful experiences for users.</p>
-      <br><br>
+      <p>I'm Happy! Happypah Akhila Aziz an Information Systems student at Universitas Pamulang who loves turning ideas into real digital products. I'm passionate about web development, from frontend design to backend logic and database systems. For me, coding is a way to solve problems and create meaningful experiences for users.</p>
       <p>I've built several academic projects using PHP, Laravel, MySQL, HTML, CSS, and JavaScript including attendance systems, e-commerce platforms, and library management systems. I care deeply about user experience because a functional app that feels great to use is what truly makes a difference.</p>
-      <br><br>
       <p>I'm a curious learner who enjoys workshops, seminars, and exploring new technologies. I'm responsible, adaptable, and love collaborating with others. My goal is to keep growing as a developer and create digital solutions that bring value to people's lives. Let's connect and build something awesome together!</p>
     </div>
   </section>
 
-  <!-- ========== CV SECTION: NOTES/BOOK STYLE ========== -->
+  <!-- SKILLS -->
   <section id="cv" class="cv-section">
-    <div class="section-header"><h2>Soft Skills & Technical Skills</h2></div>
-    
+    <div class="section-header"><h2>Soft Skills &amp; Technical Skills</h2></div>
+
     <div class="notebook">
-      <!-- Left Page: Personality -->
       <div class="notebook-page left-page">
         <div class="page-header">
           <i class="fas fa-star"></i>
@@ -69,23 +84,20 @@
           <span class="page-number">01</span>
         </div>
         <div class="page-content">
-          <div class="personality-two-columns">
-            <ul class="personality-list">
-              <li><i class="fas fa-check-circle"></i> Responsible</li>
-              <li><i class="fas fa-check-circle"></i> Disciplined</li>
-              <li><i class="fas fa-check-circle"></i> Fast Learner</li>
-              <li><i class="fas fa-check-circle"></i> Adaptable</li>
-              <li><i class="fas fa-check-circle"></i> Communicative</li>
-              <li><i class="fas fa-check-circle"></i> Collaborative</li>
-              <li><i class="fas fa-check-circle"></i> Time Management</li>
-              <li><i class="fas fa-check-circle"></i> Creative Problem Solver</li>
-              <li><i class="fas fa-check-circle"></i> Takes Initiative</li>
-            </ul>
-          </div>
+          <ul class="personality-list">
+            <li><i class="fas fa-check-circle"></i> Responsible</li>
+            <li><i class="fas fa-check-circle"></i> Disciplined</li>
+            <li><i class="fas fa-check-circle"></i> Fast Learner</li>
+            <li><i class="fas fa-check-circle"></i> Adaptable</li>
+            <li><i class="fas fa-check-circle"></i> Communicative</li>
+            <li><i class="fas fa-check-circle"></i> Collaborative</li>
+            <li><i class="fas fa-check-circle"></i> Time Management</li>
+            <li><i class="fas fa-check-circle"></i> Creative Problem Solver</li>
+            <li><i class="fas fa-check-circle"></i> Takes Initiative</li>
+          </ul>
         </div>
       </div>
 
-      <!-- Right Page: Competencies / Skills -->
       <div class="notebook-page right-page">
         <div class="page-header">
           <i class="fas fa-laptop-code"></i>
@@ -96,150 +108,219 @@
           <div class="skill-group">
             <div class="skill-cat">
               <span class="skill-icon"><i class="fab fa-html5"></i></span>
-              <div class="skill-detail">
-                <strong>Web Development</strong>
-                <p>HTML, CSS, JS, Laravel, Flutter</p>
-              </div>
+              <div class="skill-detail"><strong>Web Development</strong><p>HTML, CSS, JS, Laravel</p></div>
             </div>
             <div class="skill-cat">
               <span class="skill-icon"><i class="fab fa-android"></i></span>
-              <div class="skill-detail">
-                <strong>Mobile Development</strong>
-                <p>Flutter</p>
-              </div>
+              <div class="skill-detail"><strong>Mobile Development</strong><p>Flutter</p></div>
             </div>
             <div class="skill-cat">
               <span class="skill-icon"><i class="fas fa-paint-brush"></i></span>
-              <div class="skill-detail">
-                <strong>UI/UX Design</strong>
-                <p>Figma, Wireframing, Prototyping</p>
-              </div>
+              <div class="skill-detail"><strong>UI/UX Design</strong><p>Figma, Wireframing, Prototyping</p></div>
             </div>
             <div class="skill-cat">
               <span class="skill-icon"><i class="fas fa-vector-square"></i></span>
-              <div class="skill-detail">
-                <strong>Graphic Design</strong>
-                <p>Photoshop, Illustrator, Canva</p>
-              </div>
+              <div class="skill-detail"><strong>Graphic Design</strong><p>Photoshop, Illustrator, Canva</p></div>
             </div>
             <div class="skill-cat">
               <span class="skill-icon"><i class="fas fa-database"></i></span>
-              <div class="skill-detail">
-                <strong>Database</strong>
-                <p>MySQL</p>
-              </div>
+              <div class="skill-detail"><strong>Database</strong><p>MySQL, PostgreSQL</p></div>
+            </div>
+            <div class="skill-cat">
+              <span class="skill-icon"><i class="fas fa-chart-line"></i></span>
+              <div class="skill-detail"><strong>Data Analytics</strong><p>Power BI, DAX, Excel Solver, Metabase</p></div>
             </div>
             <div class="skill-cat">
               <span class="skill-icon"><i class="fas fa-file-alt"></i></span>
-              <div class="skill-detail">
-                <strong>Microsoft Office</strong>
-                <p>Word, Excel, PowerPoint</p>
-              </div>
+              <div class="skill-detail"><strong>Microsoft Office</strong><p>Word, Excel, PowerPoint</p></div>
             </div>
             <div class="skill-cat">
               <span class="skill-icon"><i class="fas fa-language"></i></span>
-              <div class="skill-detail">
-                <strong>English</strong>
-                <p>Intermediate Written & Verbal Communication</p>
-              </div>
+              <div class="skill-detail"><strong>English</strong><p>Intermediate Written &amp; Verbal Communication</p></div>
             </div>
           </div>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- Bottom Section: Education (with Photo Grid) & Work Experience -->
-    <div class="bottom-section">
-      <!-- EDUCATION CARD with PHOTO GRID -->
-      <div class="bottom-card">
-        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
-        <div class="edu-item">
-          <div class="edu-year">2024 – Present</div>
-          <div class="edu-title">Universitas Pamulang</div>
-          <p>Information Systems | GPA 3.71</p>
+  <!-- ACADEMIC: Education & Community Service -->
+  <section id="education" class="cv-section">
+    <div class="section-header"><h2>Education &amp; Community Service</h2></div>
+
+    <div class="notebook">
+      <div class="notebook-page left-page">
+        <div class="page-header">
+          <i class="fas fa-graduation-cap"></i>
+          <h3>Education</h3>
+          <span class="page-number">03</span>
         </div>
-        
-        <!-- Photo Grid Documentation (6 photos) -->
-        <div class="photo-grid">
-          <div class="photo-item"><img src="assets/image/dokumentasi.jpeg" alt="Documentation 1"></div>
-          <div class="photo-item"><img src="assets/image/dokumentasi4.jpeg" alt="Documentation 2"></div>
-          <div class="photo-item"><img src="assets/image/dokumentasi3.jpeg" alt="Documentation 3"></div>
-          <div class="photo-item"><img src="assets/image/dokumentasi5.png" alt="Documentation 4"></div>
-          <div class="photo-item"><img src="assets/image/dokumentasi2.jpeg" alt="Documentation 5"></div>
-          <div class="photo-item"><img src="assets/image/dokumentasi6.png" alt="Documentation 6"></div>
+        <div class="page-content">
+          <div class="edu-item">
+            <div class="edu-year">2024 – Present</div>
+            <div class="edu-title">Universitas Pamulang</div>
+            <p>Information Systems | GPA 3.71</p>
+          </div>
+          <div class="photo-grid">
+            <div class="photo-item"><img src="assets/image/dokumentasi.jpeg" alt="Campus documentation 1" loading="lazy"></div>
+            <div class="photo-item"><img src="assets/image/Impact.JPG" alt="Impact SI workshop" loading="lazy"></div>
+            <div class="photo-item"><img src="assets/image/dokumentasi3.jpeg" alt="Campus documentation 3" loading="lazy"></div>
+            <div class="photo-item"><img src="assets/image/dokumentasi5.png" alt="Campus documentation 4" loading="lazy"></div>
+            <div class="photo-item"><img src="assets/image/dokumentasi2.jpeg" alt="Campus documentation 5" loading="lazy"></div>
+            <div class="photo-item"><img src="assets/image/gemini.jpeg" alt="Campus documentation 6" loading="lazy"></div>
+          </div>
         </div>
-        <p class="photo-caption"></p>
       </div>
 
-      <!-- WORK EXPERIENCE CARD - Tanggal di kanan -->
-      <div class="bottom-card">
-        <h3><i class="fas fa-briefcase"></i> Work Experience</h3>
-        
-        <div class="exp-item">
-          <div class="exp-header-row">
-            <span class="exp-title">PT Prima Food International</span>
-            <span class="exp-period">April - June 2024</span>
-          </div>
-          <div class="exp-role">Store Crew</div>
-          <ul>
-            <li>Managed daily store operations, including product arrangement, display organization, and customer service activities.</li>
-            <li>Handled sales transactions accurately while ensuring data consistency and smooth operational processes.</li>
-            <li>Responsible for inventory management, stock checking, and maintaining product availability.</li>
-            <li>Prepared and organized sales reports to support operational monitoring and reporting.</li>
-          </ul>
+      <div class="notebook-page right-page">
+        <div class="page-header">
+          <i class="fas fa-lightbulb"></i>
+          <h3>Community Service Program</h3>
+          <span class="page-number">04</span>
         </div>
-
-        <div class="exp-item">
-          <div class="exp-header-row">
-            <span class="exp-title">PT Satukelas Adhyapana Nusantara</span>
-            <span class="exp-period">August - Nov 2024</span>
+        <div class="page-content">
+          <div class="exp-item">
+            <div class="exp-header-row">
+              <span class="exp-title">Distributed Application Development Training with Artificial Intelligence</span>
+              <span class="exp-period">2026</span>
+            </div>
+            <div class="exp-role">SMK Islamiyah Ciputat, Tangerang Selatan</div>
+            <ul>
+              <li>Participated in an AI training program and distributed application development workshop at SMK Islamiyah Ciputat.</li>
+              <li>Assisted students in exploring and using Google AI Studio.</li>
+              <li>Guided students through hands-on AI practice sessions.</li>
+              <li>Explained basic features and functions of Google AI Studio.</li>
+              <li>Helped students create and experiment with AI-powered applications.</li>
+            </ul>
           </div>
-          <div class="exp-role">Telemarketing</div>
-          <ul>
-            <li>Conducted active communication with customers to deliver information and assist in handling inquiries professionally.</li>
-            <li>Managed customer data entry, updates, and documentation with strong attention to detail and accuracy.</li>
-            <li>Developed communication, problem-solving, and adaptability skills through customer interaction and administrative tasks.</li>
-          </ul>
+          <div class="photo-grid">
+            <div class="photo-item"><img src="assets/image/pkm1.jpeg" alt="Community service documentation 1" loading="lazy"></div>
+            <div class="photo-item"><img src="assets/image/pkm4.jpeg" alt="Community service documentation 2" loading="lazy"></div>
+            <div class="photo-item"><img src="assets/image/pkm5.jpeg" alt="Community service documentation 3" loading="lazy"></div>
+          </div>
+          <div class="project-links">
+            <a href="https://www.kompasiana.com/fahrulroji2419/6ac35a89c925c412907cc9fe/dosen-unpam-gelar-pkm-pelatihan-ai-di-smk-islamiyah-ciputat?page=all" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-newspaper"></i> Read Article</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- TRAINING & CERTIFICATIONS SECTION -->
+  <!-- PROFESSIONAL: Internship & Work Experience -->
+  <section id="experience" class="cv-section">
+    <div class="section-header"><h2>Internship &amp; Work Experience</h2></div>
+
+    <div class="notebook">
+      <div class="notebook-page left-page">
+        <div class="page-header">
+          <i class="fas fa-user-tie"></i>
+          <h3>Internship</h3>
+          <span class="page-number">05</span>
+        </div>
+        <div class="page-content">
+          <div class="exp-item">
+            <div class="exp-header-row">
+              <span class="exp-title">Walikota Jakarta Selatan</span>
+              <span class="exp-period">July - August 2026</span>
+            </div>
+            <div class="exp-role">General Affairs Intern – Household Affairs Section</div>
+            <ul>
+              <li>Developed a simple digital waste management system (Bank Sampah) for administrative data entry.</li>
+              <li>Created an Excel-integrated dashboard featuring interactive charts and filters for daily, weekly, yearly, and custom date ranges.</li>
+              <li>Designed an informational banner for the office parking area.</li>
+              <li>Assisted the IT team with Windows installation and initial computer configuration.</li>
+              <li>Managed and recorded Bank Sampah transactions for administrative and bookkeeping purposes.</li>
+            </ul>
+          </div>
+          <div class="photo-grid">
+            <div class="photo-item"><img src="assets/image/magang.jpeg" alt="Internship documentation 1" loading="lazy"></div>
+            <div class="photo-item"><img src="assets/image/walkot.jpeg" alt="Internship documentation 2" loading="lazy"></div>
+            <div class="photo-item"><img src="assets/image/banner.jpeg" alt="Internship documentation 3" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="notebook-page right-page">
+        <div class="page-header">
+          <i class="fas fa-briefcase"></i>
+          <h3>Work Experience</h3>
+          <span class="page-number">06</span>
+        </div>
+        <div class="page-content">
+          <div class="exp-item">
+            <div class="exp-header-row">
+              <span class="exp-title">PT Prima Food International</span>
+              <span class="exp-period">April - June 2024</span>
+            </div>
+            <div class="exp-role">Store Crew</div>
+            <ul>
+              <li>Managed daily store operations, including product arrangement, display organization, and customer service activities.</li>
+              <li>Handled sales transactions accurately while ensuring data consistency and smooth operational processes.</li>
+              <li>Responsible for inventory management, stock checking, and maintaining product availability.</li>
+              <li>Prepared and organized sales reports to support operational monitoring and reporting.</li>
+            </ul>
+          </div>
+          <div class="exp-item">
+            <div class="exp-header-row">
+              <span class="exp-title">PT Satukelas Adhyapana Nusantara</span>
+              <span class="exp-period">August - Nov 2024</span>
+            </div>
+            <div class="exp-role">Telemarketing</div>
+            <ul>
+              <li>Conducted active communication with customers to deliver information and assist in handling inquiries professionally.</li>
+              <li>Managed customer data entry, updates, and documentation with strong attention to detail and accuracy.</li>
+              <li>Developed communication, problem-solving, and adaptability skills through customer interaction and administrative tasks.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING & CERTIFICATIONS -->
   <section id="training" class="training-section">
-    <div class="section-header"><h2>Training & Certifications</h2></div>
+    <div class="section-header"><h2>Training &amp; Certifications</h2></div>
     <div class="training-grid">
-      <div class="training-card"><i class="fas fa-certificate"></i><div class="training-info"><strong>The Future of Cybersecurity</strong><span>Seminar • 2024</span></div><a href="https://drive.google.com/drive/folders/17YGjRr3eI2FhFc126_K5muhOzHsNszDX?usp=drive_link" class="cert-link">🔗</a></div>
-      <div class="training-card"><i class="fas fa-certificate"></i><div class="training-info"><strong>Nasional NATISIA</strong><span>Seminar • 2025</span></div><a href="https://drive.google.com/drive/folders/1oCUdC1oJhHMFXlV_sYH4d-31qaAirptD?usp=drive_link" class="cert-link">🔗</a></div>
-      <div class="training-card"><i class="fas fa-certificate"></i><div class="training-info"><strong>Impact SI</strong><span>Workshop • 2025</span></div><a href="https://drive.google.com/drive/folders/1C7ndrSIxoiY_hotkJPJ6fuFw3f1I6ACw?usp=drive_link" class="cert-link">🔗</a></div>
-      <div class="training-card"><i class="fas fa-certificate"></i><div class="training-info"><strong>Coding Camp: Software Engineer</strong><span>Bootcamp • 2026</span></div><a href="https://drive.google.com/file/d/1fecL7ViX5Dj-ELxuFTruFQlW5nYGFF1C/view?usp=drivesdk" class="cert-link">🔗</a></div>
-      <div class="training-card"><i class="fas fa-certificate"></i><div class="training-info"><strong>Intro to Data Analytic</strong><span>Bootcamp • 2026</span></div><a href="https://drive.google.com/file/d/1Y3TmFLlJRaI6dDTDO6cxXICFq1IUYYlu/view?usp=drivesdk" class="cert-link">🔗</a></div>
+      <div class="training-card"><i class="fas fa-certificate"></i><div class="training-info"><strong>The Future of Cybersecurity</strong><span>Seminar • 2024</span></div><a href="https://drive.google.com/drive/folders/17YGjRr3eI2FhFc126_K5muhOzHsNszDX?usp=drive_link" class="cert-link" target="_blank" rel="noopener noreferrer" aria-label="View certificate: The Future of Cybersecurity"><i class="fas fa-arrow-up-right-from-square"></i></a></div>
+      <div class="training-card"><i class="fas fa-certificate"></i><div class="training-info"><strong>Nasional NATISIA</strong><span>Seminar • 2025</span></div><a href="https://drive.google.com/drive/folders/1oCUdC1oJhHMFXlV_sYH4d-31qaAirptD?usp=drive_link" class="cert-link" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Nasional NATISIA"><i class="fas fa-arrow-up-right-from-square"></i></a></div>
+      <div class="training-card"><i class="fas fa-certificate"></i><div class="training-info"><strong>Impact SI</strong><span>Workshop • 2025</span></div><a href="https://drive.google.com/drive/folders/1C7ndrSIxoiY_hotkJPJ6fuFw3f1I6ACw?usp=drive_link" class="cert-link" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Impact SI"><i class="fas fa-arrow-up-right-from-square"></i></a></div>
+      <div class="training-card"><i class="fas fa-certificate"></i><div class="training-info"><strong>Coding Camp: Software Engineer</strong><span>Bootcamp • 2026</span></div><a href="https://drive.google.com/file/d/1fecL7ViX5Dj-ELxuFTruFQlW5nYGFF1C/view?usp=drivesdk" class="cert-link" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Coding Camp Software Engineer"><i class="fas fa-arrow-up-right-from-square"></i></a></div>
+      <div class="training-card"><i class="fas fa-certificate"></i><div class="training-info"><strong>Intro to Data Analytic</strong><span>Bootcamp • 2026</span></div><a href="https://drive.google.com/file/d/1Y3TmFLlJRaI6dDTDO6cxXICFq1IUYYlu/view?usp=drivesdk" class="cert-link" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Intro to Data Analytic"><i class="fas fa-arrow-up-right-from-square"></i></a></div>
+      <div class="training-card"><i class="fas fa-certificate"></i><div class="training-info"><strong>CCNA: Enterprise Networking, Security, and Automation</strong><span>Course • 2026</span></div><a href="https://drive.google.com/file/d/1avrTMC1TYQ-Dm2BVGgOIXeDbsL8EdnJh/view?usp=sharing" class="cert-link" target="_blank" rel="noopener noreferrer" aria-label="View certificate: CCNA Enterprise Networking, Security, and Automation"><i class="fas fa-arrow-up-right-from-square"></i></a></div>
     </div>
   </section>
 
-  <!-- PROJECTS SECTION -->
+  <!-- PROJECTS -->
   <section id="projects" class="projects-section">
     <div class="section-header"><h2>Academic Projects</h2></div>
 
-    <!-- PROGRAMMING PROJECTS -->
-    <div class="project-category">
+    <div class="project-filter" role="group" aria-label="Filter projects">
+      <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-chip" data-filter="programming" aria-pressed="false">Programming</button>
+      <button type="button" class="filter-chip" data-filter="data" aria-pressed="false">Data Analytics</button>
+      <button type="button" class="filter-chip" data-filter="uiux" aria-pressed="false">UI/UX</button>
+      <button type="button" class="filter-chip" data-filter="graphic" aria-pressed="false">Graphic Design</button>
+    </div>
+
+    <!-- PROGRAMMING -->
+    <div class="project-category" data-category="programming">
       <div class="category-title"><i class="fas fa-code"></i><h3>Programming Project</h3></div>
 
       <div class="project-card">
         <div class="carousel-wrapper">
-          <div class="carousel-container" id="carousel1">
+          <div class="carousel-container">
             <div class="carousel-slides">
-              <div class="slide"><img src="assets/image/perpus1.png" alt="1"></div>
-              <div class="slide"><img src="assets/image/perpus2.png" alt="2"></div>
-              <div class="slide"><img src="assets/image/perpus3.png" alt="3"></div>
-              <div class="slide"><img src="assets/image/perpus5.png" alt="4"></div>
-              <div class="slide"><img src="assets/image/perpus4.png" alt="5"></div>
-              <div class="slide"><img src="assets/image/perpus6.png" alt="6"></div>
+              <div class="slide"><img src="assets/image/perpus1.png" alt="Library System - screen 1" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/perpus2.png" alt="Library System - screen 2" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/perpus3.png" alt="Library System - screen 3" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/perpus5.png" alt="Library System - screen 4" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/perpus4.png" alt="Library System - screen 5" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/perpus6.png" alt="Library System - screen 6" loading="lazy"></div>
             </div>
-            <button class="carousel-btn prev">❮</button>
-            <button class="carousel-btn next">❯</button>
+            <button type="button" class="carousel-btn prev" aria-label="Previous slide">❮</button>
+            <button type="button" class="carousel-btn next" aria-label="Next slide">❯</button>
           </div>
-          <div class="carousel-dots" id="dots1"></div>
+          <div class="carousel-dots"></div>
         </div>
         <div class="project-info">
           <h3>Library Management System</h3>
@@ -250,51 +331,50 @@
 
       <div class="project-card">
         <div class="carousel-wrapper">
-          <div class="carousel-container" id="carousel2">
+          <div class="carousel-container">
             <div class="carousel-slides">
-              <div class="slide"><img src="assets/image/absen1.png" alt="1"></div>
-              <div class="slide"><img src="assets/image/absen2.png" alt="2"></div>
-              <div class="slide"><img src="assets/image/absen3.png" alt="3"></div>
-              <div class="slide"><img src="assets/image/absen4.png" alt="4"></div>
-              <div class="slide"><img src="assets/image/absen5.png" alt="5"></div>
-              <div class="slide"><img src="assets/image/absen6.png" alt="6"></div>
-              <div class="slide"><img src="assets/image/absen7.png" alt="7"></div>
-              <div class="slide"><img src="assets/image/absen8.png" alt="8"></div>
-              <div class="slide"><img src="assets/image/absen12.png" alt="10"></div>
-              <div class="slide"><img src="assets/image/absen13.png" alt="11"></div>
-              <div class="slide"><img src="assets/image/absen11.png" alt="12"></div>
+              <div class="slide"><img src="assets/image/absen1.png" alt="Attendance System - screen 1" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/absen2.png" alt="Attendance System - screen 2" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/absen3.png" alt="Attendance System - screen 3" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/absen4.png" alt="Attendance System - screen 4" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/absen5.png" alt="Attendance System - screen 5" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/absen6.png" alt="Attendance System - screen 6" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/absen7.png" alt="Attendance System - screen 7" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/absen8.png" alt="Attendance System - screen 8" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/absen12.png" alt="Attendance System - screen 9" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/absen13.png" alt="Attendance System - screen 10" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/absen11.png" alt="Attendance System - screen 11" loading="lazy"></div>
             </div>
-            <button class="carousel-btn prev">❮</button>
-            <button class="carousel-btn next">❯</button>
+            <button type="button" class="carousel-btn prev" aria-label="Previous slide">❮</button>
+            <button type="button" class="carousel-btn next" aria-label="Next slide">❯</button>
           </div>
-          <div class="carousel-dots" id="dots2"></div>
+          <div class="carousel-dots"></div>
         </div>
         <div class="project-info">
           <h3>Student Attendance System</h3>
           <div class="project-tech"><span>PHP</span><span>MySQL</span></div>
           <p>Attendance management with authentication and record tracking.</p>
-          
         </div>
       </div>
 
       <div class="project-card">
         <div class="carousel-wrapper">
-          <div class="carousel-container" id="carousel3">
+          <div class="carousel-container">
             <div class="carousel-slides">
-              <div class="slide"><img src="assets/image/shop1.png" alt="1"></div>
-              <div class="slide"><img src="assets/image/shop2.png" alt="2"></div>
-              <div class="slide"><img src="assets/image/shop3.png" alt="3"></div>
-              <div class="slide"><img src="assets/image/shop4.png" alt="4"></div>
-              <div class="slide"><img src="assets/image/shop5.png" alt="5"></div>
-              <div class="slide"><img src="assets/image/shop6.png" alt="6"></div>
-              <div class="slide"><img src="assets/image/shop7.png" alt="7"></div>
-              <div class="slide"><img src="assets/image/shop8.png" alt="8"></div>
-              <div class="slide"><img src="assets/image/shop9.png" alt="9"></div>
+              <div class="slide"><img src="assets/image/shop1.png" alt="Mini E-Commerce - screen 1" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/shop2.png" alt="Mini E-Commerce - screen 2" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/shop3.png" alt="Mini E-Commerce - screen 3" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/shop4.png" alt="Mini E-Commerce - screen 4" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/shop5.png" alt="Mini E-Commerce - screen 5" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/shop6.png" alt="Mini E-Commerce - screen 6" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/shop7.png" alt="Mini E-Commerce - screen 7" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/shop8.png" alt="Mini E-Commerce - screen 8" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/shop9.png" alt="Mini E-Commerce - screen 9" loading="lazy"></div>
             </div>
-            <button class="carousel-btn prev"></button>
-            <button class="carousel-btn next"></button>
+            <button type="button" class="carousel-btn prev" aria-label="Previous slide">❮</button>
+            <button type="button" class="carousel-btn next" aria-label="Next slide">❯</button>
           </div>
-          <div class="carousel-dots" id="dots3"></div>
+          <div class="carousel-dots"></div>
         </div>
         <div class="project-info">
           <h3>Mini E-Commerce</h3>
@@ -305,79 +385,284 @@
 
       <div class="project-card">
         <div class="carousel-wrapper">
-          <div class="carousel-container" id="carousel8">
+          <div class="carousel-container">
             <div class="carousel-slides">
-              <div class="slide"><img src="assets/image/todolife.png" alt="1"></div>
-              <div class="slide"><img src="assets/image/todolife2.png" alt="2"></div>
+              <div class="slide"><img src="assets/image/todolife.png" alt="To-Do Life Dashboard - screen 1" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/todolife2.png" alt="To-Do Life Dashboard - screen 2" loading="lazy"></div>
             </div>
-            <button class="carousel-btn prev"></button>
-            <button class="carousel-btn next"></button>
+            <button type="button" class="carousel-btn prev" aria-label="Previous slide">❮</button>
+            <button type="button" class="carousel-btn next" aria-label="Next slide">❯</button>
           </div>
-          <div class="carousel-dots" id="dots8"></div>
+          <div class="carousel-dots"></div>
         </div>
         <div class="project-info">
           <h3>To-Do Life Dashboard</h3>
           <div class="project-tech"><span>HTML</span><span>CSS</span><span>JS</span><span>Kiro</span></div>
           <p>Pomodoro timer, task management, theme switching, LocalStorage.</p>
-          <div class="project-links"><a href="https://github.com/hepypahakhl/CodingCamp-1June-26-happypah.git" class="project-link"><i class="fab fa-github"></i> GitHub</a><a href="https://hepypahakhl.github.io/CodingCamp-1June-26-happypah/" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a></div>
+          <div class="project-links">
+            <a href="https://github.com/hepypahakhl/CodingCamp-1June-26-happypah.git" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://hepypahakhl.github.io/CodingCamp-1June-26-happypah/" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="carousel-wrapper">
+          <div class="carousel-container">
+            <div class="carousel-slides">
+              <div class="slide"><img src="assets/image/flutter1.png" alt="Mobile Learning App - screen 1" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/flutter2.png" alt="Mobile Learning App - screen 2" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/flutter3.png" alt="Mobile Learning App - screen 3" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/flutter4.png" alt="Mobile Learning App - screen 4" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/flutter5.png" alt="Mobile Learning App - screen 5" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/flutter6.png" alt="Mobile Learning App - screen 6" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/flutter7.png" alt="Mobile Learning App - screen 7" loading="lazy"></div>
+            </div>
+            <button type="button" class="carousel-btn prev" aria-label="Previous slide">❮</button>
+            <button type="button" class="carousel-btn next" aria-label="Next slide">❯</button>
+          </div>
+          <div class="carousel-dots"></div>
+        </div>
+        <div class="project-info">
+          <h3>Mobile Learning App</h3>
+          <div class="project-tech"><span>Dart</span><span>Flutter</span></div>
+          <p>Multimedia learning, video &amp; image upload, API Google Maps, music player, interactive inputs.</p>
+          <!-- TODO: link di bawah ini sama persis dengan link To-Do Life Dashboard (kemungkinan salin-tempel).
+               Ganti dengan repo Flutter kamu, lalu hapus tanda komentar.
+          <div class="project-links">
+            <a href="LINK_GITHUB_FLUTTER" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+          -->
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="carousel-wrapper">
+          <div class="carousel-container">
+            <div class="carousel-slides">
+              <div class="slide"><img src="assets/image/banksampah.png" alt="Bank Sampah - screen 1" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/banksampah1.png" alt="Bank Sampah - screen 2" loading="lazy"></div>
+            </div>
+            <button type="button" class="carousel-btn prev" aria-label="Previous slide">❮</button>
+            <button type="button" class="carousel-btn next" aria-label="Next slide">❯</button>
+          </div>
+          <div class="carousel-dots"></div>
+        </div>
+        <div class="project-info">
+          <h3>Bank Sampah</h3>
+          <div class="project-tech"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <p>Waste bank information system with Google Sheets transaction input and analytics dashboard.</p>
+          <div class="project-links">
+            <a href="https://github.com/hepypahakhl/BankSampah" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://hepypahakhl.github.io/BankSampah/" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
         </div>
       </div>
     </div>
 
-    <!-- UI/UX DESIGN -->
-    <div class="project-category">
+    <!-- DATA ANALYTICS -->
+    <div class="project-category" data-category="data">
+      <div class="category-title"><i class="fas fa-chart-line"></i><h3>Data Analytics &amp; Visualization</h3></div>
+
+      <div class="project-card">
+        <div class="carousel-wrapper">
+          <div class="carousel-container">
+            <div class="carousel-slides">
+              <div class="slide"><img src="assets/image/DashboardAnalisisOptimasiPersediaan.png" alt="Inventory Optimization Analysis Dashboard" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Inventory Optimization Analysis</h3>
+          <div class="project-tech"><span>Power BI</span><span>DAX</span><span>Data Analytics</span></div>
+          <p>Inventory optimization dashboard evaluating optimal stock capital, profit potential, and ROI per product.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="carousel-wrapper">
+          <div class="carousel-container">
+            <div class="carousel-slides">
+              <div class="slide"><img src="assets/image/DashboardAnalisisPengambilanKeputusan.png" alt="Decision Making Analysis Dashboard" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Decision Making Analysis</h3>
+          <div class="project-tech"><span>Power BI</span><span>DAX</span><span>Decision Analysis</span></div>
+          <p>Decision-making dashboard comparing stock strategies using Maximin, Maximax, EMV, and EOL methods.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="carousel-wrapper">
+          <div class="carousel-container">
+            <div class="carousel-slides">
+              <div class="slide"><img src="assets/image/DashboardAnalisisPenjualan.png" alt="Sales Demand Analysis Dashboard" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Sales Demand Analysis</h3>
+          <div class="project-tech"><span>Power BI</span><span>DAX</span><span>Sales Analytics</span></div>
+          <p>Sales demand dashboard tracking monthly demand trends and transaction distribution across market scenarios.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="carousel-wrapper">
+          <div class="carousel-container">
+            <div class="carousel-slides">
+              <div class="slide"><img src="assets/image/DashboardOptimasi.png" alt="Trade Optimization Dashboard" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Trade Optimization Dashboard</h3>
+          <div class="project-tech"><span>Power BI</span><span>DAX</span><span>Optimization</span></div>
+          <p>Trade optimization dashboard for SKU budget allocation, ROI projection, and historical sales trends.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="carousel-wrapper">
+          <div class="carousel-container">
+            <div class="carousel-slides">
+              <div class="slide"><img src="assets/image/DashboardPenjualan.png" alt="Sales Dashboard" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Sales Dashboard</h3>
+          <div class="project-tech"><span>Power BI</span><span>DAX</span><span>BI Reporting</span></div>
+          <p>Sales performance dashboard tracking net/gross revenue and transaction breakdown by product and branch.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="carousel-wrapper">
+          <div class="carousel-container">
+            <div class="carousel-slides">
+              <div class="slide"><img src="assets/image/DashboardPermintaan.png" alt="Product Demand &amp; Priority Dashboard" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Product Demand &amp; Priority Dashboard</h3>
+          <div class="project-tech"><span>Power BI</span><span>Fuzzy Logic</span><span>Data Analytics</span></div>
+          <p>Product demand and priority ranking dashboard powered by Fuzzy Logic scoring.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- UI/UX -->
+    <div class="project-category" data-category="uiux">
       <div class="category-title"><i class="fas fa-paint-brush"></i><h3>UI/UX Design</h3></div>
 
       <div class="project-card">
         <div class="carousel-wrapper">
-          <div class="carousel-container" id="carousel4">
+          <div class="carousel-container">
             <div class="carousel-slides">
-              <div class="slide"><img src="assets/image/login.png" alt="Login"></div>
-              <div class="slide"><img src="assets/image/register.png" alt="Register"></div>
-              <div class="slide"><img src="assets/image/home.png" alt="Home"></div>
-              <div class="slide"><img src="assets/image/dashboard.png" alt="Dashboard"></div>
-              <div class="slide"><img src="assets/image/dashboard guest.png" alt="Guest"></div>
-              <div class="slide"><img src="assets/image/chara.png" alt="Character"></div>
-              <div class="slide"><img src="assets/image/theme.png" alt="Theme"></div>
+              <div class="slide"><img src="assets/image/login.png" alt="Dress Up Game UI - Login" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/register.png" alt="Dress Up Game UI - Register" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/home.png" alt="Dress Up Game UI - Home" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/dashboard.png" alt="Dress Up Game UI - Dashboard" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/dashboard%20guest.png" alt="Dress Up Game UI - Guest dashboard" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/chara.png" alt="Dress Up Game UI - Character" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/theme.png" alt="Dress Up Game UI - Theme" loading="lazy"></div>
             </div>
-            <button class="carousel-btn prev">❮</button>
-            <button class="carousel-btn next">❯</button>
+            <button type="button" class="carousel-btn prev" aria-label="Previous slide">❮</button>
+            <button type="button" class="carousel-btn next" aria-label="Next slide">❯</button>
           </div>
-          <div class="carousel-dots" id="dots4"></div>
+          <div class="carousel-dots"></div>
         </div>
         <div class="project-info">
           <h3>Futuristic Dress Up Game UI</h3>
           <div class="project-tech"><span>Figma</span><span>Prototype</span></div>
           <p>Authentication, character customization, theme selection, avatar management.</p>
+          <div class="project-links">
+            <a href="https://www.figma.com/proto/RxZcKqKzl3m7mVq3X7sn6u/Dress-for-the-Future?node-id=69-4&amp;p=f&amp;t=3sIvuV5Ae3vYLllQ-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=69%3A4" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-figma"></i> View Prototype</a>
+          </div>
         </div>
       </div>
 
       <div class="project-card">
         <div class="carousel-wrapper">
-          <div class="carousel-container portrait-mode" id="carousel5">
+          <div class="carousel-container">
             <div class="carousel-slides">
-              <div class="slide"><img src="assets/image/Skincare.png" alt="Skincare"></div>
+              <div class="slide"><img src="assets/image/akademik1.png" alt="Portal Akademik - Login" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/akademik2.png" alt="Portal Akademik - Home" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/akademik3.png" alt="Portal Akademik - Declined submission" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/akademik4.png" alt="Portal Akademik - Warning" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/akademik5.png" alt="Portal Akademik - Success" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/akademik6.png" alt="Portal Akademik - Activity points" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/akademik7.png" alt="Portal Akademik - Settings" loading="lazy"></div>
             </div>
-            <button class="carousel-btn prev"></button>
-            <button class="carousel-btn next"></button>
+            <button type="button" class="carousel-btn prev" aria-label="Previous slide">❮</button>
+            <button type="button" class="carousel-btn next" aria-label="Next slide">❯</button>
           </div>
-          <div class="carousel-dots" id="dots5"></div>
+          <div class="carousel-dots"></div>
+        </div>
+        <div class="project-info">
+          <h3>Portal Akademik</h3>
+          <div class="project-tech"><span>Figma</span><span>Prototype</span></div>
+          <p>UI/UX design for a web-based academic platform that allows students to submit activity certificates, track submission status, and monitor their accumulated activity points.</p>
+          <div class="project-links">
+            <a href="https://www.figma.com/proto/LqXI64VDT4DTp2qBpItf8n/Untitled?t=3sIvuV5Ae3vYLllQ-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;node-id=1017-38&amp;starting-point-node-id=1017%3A38" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-figma"></i> View Prototype</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="carousel-wrapper">
+          <div class="carousel-container">
+            <div class="carousel-slides">
+              <div class="slide"><img src="assets/image/health1.png" alt="VitalCare - Home" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/health2.png" alt="VitalCare - Report" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/health3.png" alt="VitalCare - Activity" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/health4.png" alt="VitalCare - Log" loading="lazy"></div>
+            </div>
+            <button type="button" class="carousel-btn prev" aria-label="Previous slide">❮</button>
+            <button type="button" class="carousel-btn next" aria-label="Next slide">❯</button>
+          </div>
+          <div class="carousel-dots"></div>
+        </div>
+        <div class="project-info">
+          <h3>VitalCare</h3>
+          <div class="project-tech"><span>Figma</span><span>Prototype</span></div>
+          <p>Health tracking mobile app UI with a daily overview, health reports, activity tracking, and activity logs.</p>
+          <div class="project-links">
+            <a href="https://www.figma.com/proto/7WCMsj4ovavTzJEnPOQ2KG/Untitled?node-id=1016-342&amp;p=f&amp;t=3sIvuV5Ae3vYLllQ-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=1001%3A4" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-figma"></i> View Prototype</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="carousel-wrapper">
+          <div class="carousel-container portrait-mode">
+            <div class="carousel-slides">
+              <div class="slide"><img src="assets/image/Skincare.png" alt="Skincare Shop Mobile App" loading="lazy"></div>
+            </div>
+          </div>
         </div>
         <div class="project-info">
           <h3>Skincare Shop Mobile App</h3>
           <div class="project-tech"><span>Figma</span><span>Prototype</span></div>
           <p>Mobile app UI with modern design and product browsing.</p>
+          <div class="project-links">
+            <a href="https://www.figma.com/proto/fe5SESWtn0QcQHnxZNA4up/Latihan?node-id=1-48&amp;p=f&amp;t=3sIvuV5Ae3vYLllQ-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=1%3A2" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-figma"></i> View Prototype</a>
+          </div>
         </div>
       </div>
     </div>
 
     <!-- GRAPHIC DESIGN -->
-    <div class="project-category">
+    <div class="project-category" data-category="graphic">
       <div class="category-title"><i class="fas fa-vector-square"></i><h3>Graphic Design</h3></div>
 
       <div class="project-card">
         <div class="single-image-wrapper">
-          <img src="assets/image/banner.png" alt="Carnival Event Banner" class="single-image">
+          <img src="assets/image/banner.png" alt="Carnival Event Banner" class="single-image" loading="lazy">
         </div>
         <div class="project-info">
           <h3>Carnival Event Banner</h3>
@@ -388,15 +673,15 @@
 
       <div class="project-card">
         <div class="carousel-wrapper">
-          <div class="carousel-container portrait-mode" id="carousel7">
+          <div class="carousel-container portrait-mode">
             <div class="carousel-slides">
-              <div class="slide"><img src="assets/image/idcard.png" alt="ID Card Front"></div>
-              <div class="slide"><img src="assets/image/idcard2.png" alt="ID Card Back"></div>
+              <div class="slide"><img src="assets/image/idcard.png" alt="Student ID Card - front" loading="lazy"></div>
+              <div class="slide"><img src="assets/image/idcard2.png" alt="Student ID Card - back" loading="lazy"></div>
             </div>
-            <button class="carousel-btn prev">❮</button>
-            <button class="carousel-btn next">❯</button>
+            <button type="button" class="carousel-btn prev" aria-label="Previous slide">❮</button>
+            <button type="button" class="carousel-btn next" aria-label="Next slide">❯</button>
           </div>
-          <div class="carousel-dots" id="dots7"></div>
+          <div class="carousel-dots"></div>
         </div>
         <div class="project-info">
           <h3>Student ID Card Design</h3>
@@ -407,7 +692,7 @@
     </div>
   </section>
 
-  <!-- CONTACT SECTION -->
+  <!-- CONTACT -->
   <section id="contact" class="contact-section">
     <div class="contact-box">
       <span><i class="fas fa-palette"></i> Connect</span>
@@ -415,18 +700,21 @@
       <p>Interested in collaboration, internship, or creative projects?</p>
       <p>Choose your preferred way to connect below~ ^^</p>
       <div class="contact-links">
-        <a href="https://www.linkedin.com/in/happypah-akhila-aziz-5bb605376" class="contact-link"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
-        <a href="https://github.com/hepypahakhl" class="contact-link"><i class="fab fa-github"></i> GitHub</a>
+        <a href="https://www.linkedin.com/in/happypah-akhila-aziz-5bb605376" class="contact-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+        <a href="https://github.com/hepypahakhl" class="contact-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
         <a href="mailto:hepyakhila@gmail.com" class="contact-link"><i class="far fa-envelope"></i> Email</a>
-        <a href="https://wa.me/6285692149714" class="contact-link"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        <a href="https://wa.me/6285692149714" class="contact-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp</a>
       </div>
     </div>
   </section>
 
+  </main>
+
   <footer>
-    <p>© 2026 Happypah Akhila Aziz </p>
-    <div class="footer-note"><i class="fas fa-heart"></i> crafted with curiosity & love</div>
+    <p>© 2026 Happypah Akhila Aziz</p>
   </footer>
+
+  <button type="button" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
 
   <script src="script.js"></script>
 </body>
